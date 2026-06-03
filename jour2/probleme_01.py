@@ -40,4 +40,4 @@ else:
 coords = [(zA.real, zA.imag), (zB.real, zB.imag), (zC.real, zC.imag), (zD.real, zD.imag)]
 aire_surface = abs(sum(coords[i][0] * coords[(i+1)%4][1] - coords[(i+1)%4][0] * coords[i][1] for i in range(4)))/2
 
-print("l'aire de la surface de ce quadrilatere est : ", aire_surface)
+print("l'aire de la surface de ce quadrilatere est : ", aire_surface)# Revise le Jour 3
